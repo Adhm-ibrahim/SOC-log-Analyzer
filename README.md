@@ -2,9 +2,6 @@
 
 An interactive Python and Streamlit tool for SOC Tier 1 log analysis that parses Linux authentication logs (`auth.log`, `.log`, `.txt`), extracts IPv4 addresses with regular expressions, counts repeated failed attempts, and highlights potential SSH brute-force sources.
 
-## Live Demo
-https://soc-log-analyzer1-bewet2emkrjxnb9z5j3iaf.streamlit.app/
-
 ## Features
 - Upload `.log` or `.txt` authentication log files (`sample.log` included for quick testing).
 - Filter lines containing `Failed` or `Invalid` and extract IPv4 addresses using Regex.
